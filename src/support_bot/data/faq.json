@@ -1,0 +1,76 @@
+[
+  {
+    "id": "shipping",
+    "question_en": "How long does shipping take?",
+    "question_fa": "ارسال چقدر طول می‌کشد؟",
+    "answer_en": "Orders ship within 24 hours. Delivery takes 2-4 business days nationwide, and shipping is free on orders over $50.",
+    "answer_fa": "سفارش‌ها ظرف ۲۴ ساعت ارسال می‌شوند. تحویل ۲ تا ۴ روز کاری طول می‌کشد و ارسال برای سفارش‌های بالای ۵۰ دلار رایگان است.",
+    "keywords": [
+      "shipping",
+      "delivery",
+      "ارسال",
+      "تحویل"
+    ]
+  },
+  {
+    "id": "returns",
+    "question_en": "What is your return policy?",
+    "question_fa": "شرایط مرجوعی چیست؟",
+    "answer_en": "You can return unused items within 30 days for a full refund. Start a return from your order page or ask for a human agent here.",
+    "answer_fa": "تا ۳۰ روز می‌توانید کالای استفاده‌نشده را برگردانید و مبلغ کامل را پس بگیرید.",
+    "keywords": [
+      "return",
+      "refund",
+      "مرجوع",
+      "بازگشت"
+    ]
+  },
+  {
+    "id": "size",
+    "question_en": "How do I choose the right size?",
+    "question_fa": "سایز مناسب را چطور انتخاب کنم؟",
+    "answer_en": "Our sizes run true to size. If you are between sizes, we recommend sizing up for jackets and down for stretch fabrics.",
+    "answer_fa": "سایزها استاندارد هستند؛ اگر بین دو سایز هستید برای کت سایز بزرگ‌تر را پیشنهاد می‌کنیم.",
+    "keywords": [
+      "size",
+      "sizing",
+      "سایز"
+    ]
+  },
+  {
+    "id": "payment",
+    "question_en": "Which payment methods do you accept?",
+    "question_fa": "چه روش‌های پرداختی دارید؟",
+    "answer_en": "We accept Visa, Mastercard, and cash on delivery in selected cities.",
+    "answer_fa": "ویزا، مسترکارت و پرداخت هنگام تحویل در شهرهای منتخب پذیرفته می‌شود.",
+    "keywords": [
+      "payment",
+      "pay",
+      "پرداخت"
+    ]
+  },
+  {
+    "id": "discount",
+    "question_en": "Is there a discount code?",
+    "question_fa": "کد تخفیف دارید؟",
+    "answer_en": "New customers get 10% off their first order with code WELCOME10.",
+    "answer_fa": "مشتریان جدید با کد WELCOME10 ده درصد تخفیف اولین سفارش را می‌گیرند.",
+    "keywords": [
+      "discount",
+      "code",
+      "تخفیف"
+    ]
+  },
+  {
+    "id": "hours",
+    "question_en": "What are your support hours?",
+    "question_fa": "ساعات پشتیبانی چیست؟",
+    "answer_en": "Human agents are available Sat-Thu, 9:00-21:00. This bot answers 24/7.",
+    "answer_fa": "پشتیبانی انسانی شنبه تا پنجشنبه ۹ تا ۲۱ فعال است؛ این ربات شبانه‌روزی پاسخ می‌دهد.",
+    "keywords": [
+      "hours",
+      "support",
+      "پشتیبانی"
+    ]
+  }
+]

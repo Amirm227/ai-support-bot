@@ -1,0 +1,23 @@
+[
+  {
+    "code": "MD-1001",
+    "status": "Shipped - out for delivery",
+    "items": "Linen shirt (M), cotton trousers (32)",
+    "eta": "Today by 18:00",
+    "carrier": "Demo Express"
+  },
+  {
+    "code": "MD-1002",
+    "status": "Processing in warehouse",
+    "items": "Summer dress (S)",
+    "eta": "2 business days",
+    "carrier": "Demo Express"
+  },
+  {
+    "code": "MD-1003",
+    "status": "Delivered",
+    "items": "Denim jacket (L)",
+    "eta": "Delivered yesterday",
+    "carrier": "Demo Express"
+  }
+]
