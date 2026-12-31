@@ -126,12 +126,10 @@ CI runs the same checks on every push (see `.github/workflows/ci.yml`).
 
 ## Screenshots
 
-> _Screenshots coming soon: `/start` menu, FAQ answer, order tracking,
-> human handoff, and the admin `/stats` view._
+Live demo running on Telegram (@amirmahdi_support_bot): start menu, Persian
+FAQ answer, order tracking, and English sizing advice.
 
-| Start menu | Order tracking | Human handoff |
-|---|---|---|
-| _placeholder_ | _placeholder_ | _placeholder_ |
+![Live demo](docs/demo.png)
 
 ## Roadmap
 
